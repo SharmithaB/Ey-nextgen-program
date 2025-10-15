@@ -1,0 +1,26 @@
+h1{
+color: #302aa5;
+}
+h2{
+color: blueviolet;
+}
+*
+{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    background-color: chartreuse;
+}
+.Topic{
+    font-size: large;
+    font-weight: bold;
+    line-height: 1.5rem;
+}
+.content {
+          display: grid;
+          grid-template-columns:repeat(300px);
+.para{
+    font-size: large;
+    font-weight: bold;
+    line-height: 1.5rem;
+}
